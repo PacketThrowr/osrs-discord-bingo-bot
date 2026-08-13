@@ -1,0 +1,970 @@
+
+{
+	"game": {
+		"name": "NK Fall 2026 Bingo",
+		"version": "1.0",
+		"settings": {
+			"size": 5
+		},
+		"board": [
+			[
+				{
+                    "id": "A1",
+                    "name": "UpgradeScape", 
+                    "condition": "and",
+                    "unique": null,
+                    "count": null,
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Amulet_of_rancour_detail.png?43deb",
+                    "items": [
+                        {
+                        "name": "Zenyte 1",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Zenyte_shard_detail.png?c5a63"
+                        },
+                        {
+                        "name": "Zenyte 2",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Zenyte_shard_detail.png?c5a63"
+                        },
+                        {
+                        "name": "Zenyte 3",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Zenyte_shard_detail.png?c5a63"
+                        },
+                        {
+                        "name": "Araxyte fang",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Araxyte_fang_detail.png?43deb"
+                        },
+                        {
+                        "name": "Mokhaiotl cloth",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Mokhaiotl_cloth_detail.png?d06ed"
+                        },
+                        {
+                        "name": "Elder venator fang",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Elder_venator_fang_detail.png?59cce"
+                        }
+                ]
+            },
+				{
+                    "id": "A2",
+                    "name": "", 
+                    "condition": "and",
+                    "unique": null,
+                    "count": "1",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Tonalztics_of_ralos_detail.png?fa107",
+                    "items": [
+                        {
+                        "name": "Tonalztics of ralos",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Tonalztics_of_ralos_detail.png?fa107"
+                        }
+                ]
+            },
+				{
+                    "id": "A3",
+                    "name": "", 
+                    "condition": "and",
+                    "unique": false,
+                    "count": "3",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/The_Nightmare.png?0128a",
+                    "items": [
+                        {
+                        "name": "Nightmare staff",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Nightmare_staff.png?1bf3c"
+                        },
+                        {
+                        "name": "Inquisitor's great helm",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Inquisitor%27s_great_helm.png?e75c0"
+                        },
+                        {
+                        "name": "Inquisitor's hauberk",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Inquisitor%27s_hauberk.png?19317"
+                        },
+                        {
+                        "name": "Inquisitor's plateskirt",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Inquisitor%27s_plateskirt.png?19317"
+                        },
+                        {
+                        "name": "Inquisitor's mace",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Inquisitor%27s_mace.png?13f14"
+                        },
+                        {
+                        "name": "Eldritch orb",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Eldritch_orb.png?7a7c0"
+                        },
+                        {
+                        "name": "Harmonised orb",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Harmonised_orb.png?bfea5"
+                        },
+                        {
+                        "name": "Volatile orb",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Volatile_orb.png?a7de8"
+                        }
+                ]
+            },
+				{
+                    "id": "A4",
+                    "name": "", 
+                    "condition": "or",
+                    "unique": false,
+                    "count": "1",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Webweaver_bow_%28u%29_detail.png/360px-Webweaver_bow_%28u%29_detail.png?d94c1",
+                    "items": [
+                        {
+                        "name": "Webweaver bow",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Webweaver_bow_%28u%29_detail.png/360px-Webweaver_bow_%28u%29_detail.png?d94c1",
+                        "condition": "and",
+                        "unique": true,
+                        "count": "2",
+                        "items": [
+                            {
+                            "name": "Craw's bow",
+                            "picture_url": "https://oldschool.runescape.wiki/images/thumb/Craw%27s_bow_%28u%29_detail.png/360px-Craw%27s_bow_%28u%29_detail.png?bf1fd"
+                            },
+                            {
+                            "name": "Fangs of venenatis",
+                            "picture_url": "https://oldschool.runescape.wiki/images/thumb/Fangs_of_venenatis_detail.png/260px-Fangs_of_venenatis_detail.png?bb22e"
+                            }
+                        ]
+                        },
+                        {
+                        "name": "Ursine chainmace",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Ursine_chainmace_%28u%29.png?26d89",
+                        "condition": "and",
+                        "unique": true,
+                        "count": "2",
+                        "items": [
+                            {
+                            "name": "Viggora's chainmace",
+                            "picture_url": "https://oldschool.runescape.wiki/images/thumb/Viggora%27s_chainmace_%28u%29_detail.png/340px-Viggora%27s_chainmace_%28u%29_detail.png?cbd46"
+                            },
+                            {
+                            "name": "Claws of callisto",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Claws_of_callisto.png?d6057"
+                            }
+                        ]
+                        },
+                        {
+                        "name": "Accursed sceptre",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Accursed_sceptre_%28u%29.png?7a41c",
+                        "condition": "and",
+                        "unique": true,
+                        "count": "2",
+                        "items": [
+                            {
+                            "name": "Thammaron's sceptre",
+                            "picture_url": "https://oldschool.runescape.wiki/images/thumb/Thammaron%27s_sceptre_detail.png/300px-Thammaron%27s_sceptre_detail.png?67e8e"
+                            },
+                            {
+                            "name": "Skull of vet'ion",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Skull_of_vet%27ion.png?49bea"
+                            }
+                        ]
+                        }
+                ]
+            },
+				{
+                    "id": "A5",
+                    "name": "Max Treads", 
+                    "condition": "and",
+                    "unique": null,
+                    "count": null,
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Avernic_treads_%28max%29_detail.png/280px-Avernic_treads_%28max%29_detail.png?3ecf0",
+                    "items": [
+                        {
+                        "name": "Avernic treads",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Avernic_treads.png?fba52"
+                        },
+                        {
+                        "name": "Primordial crystal",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Primordial_crystal.png?219da"
+                        },
+                        {
+                        "name": "Pegasian crystal",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Pegasian_crystal.png?97482"
+                        },
+                        {
+                        "name": "Eternal crystal",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Eternal_crystal.png?b8cf0"
+                        }
+                ]
+            }
+			],
+			[
+				{
+                    "id": "B1",
+                    "name": "Holy moleys", 
+                    "condition": "and",
+                    "unique": null,
+                    "count": null,
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Holy_moleys_detail.png/380px-Holy_moleys_detail.png?4c0c5",
+                    "items": [
+                        {
+                        "name": "Holy sandals",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Holy_sandals.png?53fc0"
+                        },
+                        {
+                        "name": "Mole slippers",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Mole_slippers.png?8cc7e"
+                        }
+                ]
+            },
+				{
+                    "id": "B2",
+                    "name": "", 
+                    "condition": "or",
+                    "unique": false,
+                    "count": "1",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Mortimer_chathead.png?5dfa3",
+                    "items": [
+                        {
+                        "name": "Imbued heart",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Imbued_heart_detail.png/300px-Imbued_heart_detail.png?be01a"
+                        },
+                        {
+                        "name": "Eternal gem",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Eternal_gem_detail.png/200px-Eternal_gem_detail.png?efe23"
+                        },
+                        {
+                        "name": "Superior Staffs",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Accursed_sceptre_%28u%29.png?7a41c",
+                        "condition": "and",
+                        "unique": false,
+                        "count": "4",
+                        "items": [
+                            {
+                            "name": "Mist battlestaff",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Mist_battlestaff.png?92ebd"
+                            },
+                            {
+                            "name": "Dust battlestaff",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Dust_battlestaff.png?5eb13"
+                            }
+                        ]
+                        }
+                ]
+            },
+				{
+                    "id": "B3",
+                    "name": "", 
+                    "condition": "and",
+                    "unique": null,
+                    "count": "5",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Amulet_of_rancour_detail.png?43deb",
+                    "items": [
+                        {
+                        "name": "Uncut onyx 1",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Uncut_onyx_detail.png/240px-Uncut_onyx_detail.png?e22b5"
+                        },
+                        {
+                        "name": "Uncut onyx 2",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Uncut_onyx_detail.png/240px-Uncut_onyx_detail.png?e22b5"
+                        },
+                        {
+                        "name": "Uncut onyx 3",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Uncut_onyx_detail.png/240px-Uncut_onyx_detail.png?e22b5"
+                        },
+                        {
+                        "name": "Uncut onyx 4",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Uncut_onyx_detail.png/240px-Uncut_onyx_detail.png?e22b5"
+                        },
+                        {
+                        "name": "Uncut onyx 5",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Uncut_onyx_detail.png/240px-Uncut_onyx_detail.png?e22b5"
+                        }
+                ]
+            },
+				{
+                        "id": "B4",
+                        "name": "",
+                        "condition": null,
+                        "unique": null,
+                        "count": null,
+                        "type": "xp",
+                        "skill": "119",
+                        "items": null,
+                        "picture_url": "https://oldschool.runescape.wiki/images/Sailing.png?1be61"
+            },
+				{
+                    "id": "B5",
+                    "name": "", 
+                    "condition": "or",
+                    "unique": false,
+                    "count": "1",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Zulrah_%28serpentine%29.png/500px-Zulrah_%28serpentine%29.png?29a54",
+                    "items": [
+                        {
+                        "name": "Pet snakeling",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Pet_snakeling.png?c0946"
+                        },
+                        {
+                        "name": "Tanzanite mutagen",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Tanzanite_mutagen.png?62c54"
+                        },
+                        {
+                        "name": "Magma mutagen",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Magma_mutagen.png?ed6d0"
+                        },
+                        {
+                        "name": "Zulrah Uniques",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Accursed_sceptre_%28u%29.png?7a41c",
+                        "condition": "and",
+                        "unique": false,
+                        "count": "4",
+                        "items": [
+                            {
+                            "name": "Tanzanite fang",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Tanzanite_fang.png?57bdc"
+                            },
+                            {
+                            "name": "Magic fang",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Magic_fang.png?ed6d0"
+                            },
+                            {
+                            "name": "Serpentine visage",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Serpentine_visage.png?c943f"
+                            },
+                            {
+                            "name": "Jar of swamp",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Jar_of_swamp.png?d94ce"
+                            }
+                        ]
+                        }
+                ]
+            }
+			],
+			[
+				{
+                    "id": "C1",
+                    "name": "Dragon Hunter", 
+                    "condition": "and",
+                    "unique": true,
+                    "count": "2",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Amulet_of_rancour_detail.png?43deb",
+                    "items": [
+                        {
+                        "name": "Dragon hunter wand",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Dragon_hunter_wand_detail.png/260px-Dragon_hunter_wand_detail.png?a3e16"
+                        },
+                        {
+                        "name": "Dragon hunter crossbow",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Dragon_hunter_crossbow_detail.png/342px-Dragon_hunter_crossbow_detail.png?246a5"
+                        },
+                        {
+                        "name": "Hydra's claw",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Hydra%27s_claw_detail.png/260px-Hydra%27s_claw_detail.png?994b3"
+                        },
+                        {
+                        "name": "Draconic visage",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Draconic_visage_detail.png/260px-Draconic_visage_detail.png?6edab"
+                        },
+                        {
+                        "name": "Skeletal visage",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Skeletal_visage_detail.png/260px-Skeletal_visage_detail.png?bccc7"
+                        },
+                        {
+                        "name": "Wyvern visage",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Wyvern_visage_detail.png/260px-Wyvern_visage_detail.png?731c6"
+                        }
+                ]
+            },
+				{
+                    "id": "C2",
+                    "name": "", 
+                    "condition": "or",
+                    "unique": true,
+                    "count": "1",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Nex.png/540px-Nex.png?2a1b3",
+                    "items": [
+                        {
+                        "name": "Zaryte vambraces",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Zaryte_vambraces.png?5828d"
+                        },
+                        {
+                        "name": "Nihil horn",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Nihil_horn.png?f4677"
+                        },
+                        {
+                        "name": "Torva full helm",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Torva_full_helm_%28damaged%29.png?e82f5"
+                        },
+                        {
+                        "name": "Torva platebody",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Torva_platebody_%28damaged%29.png?e82f5"
+                        },
+                        {
+                        "name": "Torva platelegs",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Torva_platelegs_%28damaged%29.png?e82f5"
+                        },
+                        {
+                        "name": "Ancient hilt",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Ancient_hilt.png?ab0b0"
+                        },
+                        {
+                        "name": "Nexling",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Nexling.png?23e0d"
+                        }
+                ]
+            },
+				{
+                    "id": "C3",
+                    "name": "",
+                    "condition": "or",
+                    "unique": false,
+                    "count": "8",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Nex.png/540px-Nex.png?2a1b3",
+                    "items": [
+                        {
+                        "name": "Godsword Shard",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Godsword_shard_1_detail.png/240px-Godsword_shard_1_detail.png?5e19c"
+                        },
+                        {
+                        "name": "Bandos Unique",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Bandos_chestplate.png?f928c"
+                        },
+                        {
+                        "name": "Zammy Unique",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/K%27ril_Tsutsaroth.png/560px-K%27ril_Tsutsaroth.png?73bda"
+                        },
+                        {
+                        "name": "Armadyl Unique",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Kree%27arra.png/560px-Kree%27arra.png?ba75c"
+                        },
+                        {
+                        "name": "Saradomin Unique",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Commander_Zilyana.png/500px-Commander_Zilyana.png?c5eaa"
+                        },
+                        {
+                        "name": "Nex Unique",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Nex.png/540px-Nex.png?2a1b3"
+                        }
+                ]
+            },
+				{
+                    "id": "C4",
+                    "name": "Where Tome of Air?",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "3",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Nex.png/540px-Nex.png?2a1b3",
+                    "items": [
+                        {
+                        "name": "Tome of fire",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Tome_of_fire_detail.png/320px-Tome_of_fire_detail.png?b9bae"
+                        },
+                        {
+                        "name": "Tome of water",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Tome_of_water_detail.png/320px-Tome_of_water_detail.png?2502c"
+                        },
+                        {
+                        "name": "Tome of earth",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Tome_of_earth_detail.png/320px-Tome_of_earth_detail.png?175ef"
+                        }
+                ]
+            },
+				{
+                    "id": "C5",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "7",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Eclipse_Moon.png/280px-Eclipse_Moon.png?c3e72",
+                    "items": [
+                        {
+                        "name": "Ahrim's staff",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Ahrim%27s_staff_detail.png/240px-Ahrim%27s_staff_detail.png?501df"
+                        },
+                        {
+                        "name": "Dharok's greataxe",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Dharok%27s_greataxe_detail.png/260px-Dharok%27s_greataxe_detail.png?d8a0b"
+                        },
+                        {
+                        "name": "Guthan's warspear",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Guthan%27s_warspear_detail.png/300px-Guthan%27s_warspear_detail.png?7ee78"
+                        },
+                        {
+                        "name": "Karil's crossbow",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Karil%27s_crossbow_detail.png/240px-Karil%27s_crossbow_detail.png?0ea22"
+                        },
+                        {
+                        "name": "Torag's hammers",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Torag%27s_hammers_detail.png/260px-Torag%27s_hammers_detail.png?05420"
+                        },
+                        {
+                        "name": "Verac's flail",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Verac%27s_flail_detail.png/240px-Verac%27s_flail_detail.png?f8590"
+                        },
+                        {
+                        "name": "Eclipse atlatl",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Eclipse_atlatl.png?77621"
+                        },
+                        {
+                        "name": "Dual macuahuitl",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dual_macuahuitl.png?77621"
+                        },
+                        {
+                        "name": "Blue moon spear",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Blue_moon_spear.png?c58ef"
+                        }
+                ]
+            }
+			],
+			[
+				{
+                    "id": "D1",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "4",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Ancient_chest.png/500px-Ancient_chest.png?7727b",
+                    "items": [
+                        {
+                        "name": "Dexterous prayer scroll",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dexterous_prayer_scroll.png?6b57c"
+                        },
+                        {
+                        "name": "Arcane prayer scroll",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Arcane_prayer_scroll.png?1f712"
+                        },
+                        {
+                        "name": "Twisted buckler",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Twisted_buckler.png?5c5a6"
+                        },
+                        {
+                        "name": "Dragon hunter crossbow",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dragon_hunter_crossbow.png?cc5f3"
+                        },
+                        {
+                        "name": "Ancestral hat",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Ancestral_hat.png?ec289"
+                        },
+                        {
+                        "name": "Ancestral robe top",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Ancestral_robe_top.png?8d9e1"
+                        },
+                        {
+                        "name": "Ancestral robe bottom",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Ancestral_robe_bottom.png?15de7"
+                        },
+                        {
+                        "name": "Dinh's bulwark",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dinh%27s_bulwark.png?2c9d4"
+                        },
+                        {
+                        "name": "Dragon claws",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dragon_claws.png?c85b3"
+                        },
+                        {
+                        "name": "Elder maul",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Elder_maul.png?0a875"
+                        },
+                        {
+                        "name": "Kodai insignia",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Kodai_insignia.png?ec129"
+                        },
+                        {
+                        "name": "Twisted bow",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Twisted_bow.png?08f42"
+                        }
+                ]
+            },
+				{
+                    "id": "D2",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "4",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Monumental_chest_%28teammate%27s%2C_closed%29.png/560px-Monumental_chest_%28teammate%27s%2C_closed%29.png?86e6f",
+                    "items": [
+                        {
+                        "name": "Avernic defender hilt",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Avernic_defender_hilt.png?2baad"
+                        },
+                        {
+                        "name": "Ghrazi rapier",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Ghrazi_rapier.png?d2266"
+                        },
+                        {
+                        "name": "Sanguinesti staff",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Sanguinesti_staff_%28uncharged%29.png?dcaa9"
+                        },
+                        {
+                        "name": "Justiciar faceguard",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Justiciar_faceguard.png?fb842"
+                        },
+                        {
+                        "name": "Justiciar chestguard",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Justiciar_chestguard.png?fb842"
+                        },
+                        {
+                        "name": "Justiciar legguards",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Justiciar_legguards.png?cff7a"
+                        },
+                        {
+                        "name": "Scythe of vitur",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Scythe_of_vitur_%28uncharged%29.png?c82f9"
+                        }
+                ]
+            },
+				{
+                    "id": "D3",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "4",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Chest_%28Tombs_of_Amascut%2C_open%29.png/500px-Chest_%28Tombs_of_Amascut%2C_open%29.png?a0d1e",
+                    "items": [
+                        {
+                        "name": "Osmumten's fang",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Osmumten%27s_fang.png?8bfab"
+                        },
+                        {
+                        "name": "Lightbearer",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Lightbearer.png?6da96"
+                        },
+                        {
+                        "name": "Elidinis' ward",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Elidinis%27_ward.png?a2353"
+                        },
+                        {
+                        "name": "Masori mask",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Masori_mask.png?44891"
+                        },
+                        {
+                        "name": "Masori body",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Masori_body.png?44891"
+                        },
+                        {
+                        "name": "Masori chaps",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Masori_chaps.png?44891"
+                        },
+                        {
+                        "name": "Tumeken's shadow",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Tumeken%27s_shadow_%28uncharged%29.png?3169b"
+                        }
+                ]
+            },
+				{
+                    "id": "D4",
+                    "name": "", 
+                    "condition": "or",
+                    "unique": false,
+                    "count": "1",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Reward_Chest_%28The_Gauntlet%29.png/560px-Reward_Chest_%28The_Gauntlet%29.png?69415",
+                    "items": [
+                        {
+                        "name": "Enhanced crystal weapon seed",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Enhanced_crystal_weapon_seed.png?b8cf0"
+                        },
+                        {
+                        "name": "Armour Seeds",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f",
+                        "condition": "and",
+                        "unique": true,
+                        "count": "6",
+                        "items": [
+                            {
+                            "name": "Crystal armour seed 1",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f"
+                            },
+                            {
+                            "name": "Crystal armour seed 2",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f"
+                            },
+                            {
+                            "name": "Crystal armour seed 3",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f"
+                            },
+                            {
+                            "name": "Crystal armour seed 4",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f"
+                            },
+                            {
+                            "name": "Crystal armour seed 5",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f"
+                            },
+                            {
+                            "name": "Crystal armour seed 6",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Crystal_armour_seed.png?ec18f"
+                            }
+                        ]
+                        }
+                ]
+            },
+				{
+                    "id": "D5",
+                    "name": "", 
+                    "condition": "and",
+                    "unique": false,
+                    "count": "2",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Yama.png?7653a",
+                    "items": [
+                        {
+                        "name": "Oathplate",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Yama.png?7653a",
+                        "condition": "and",
+                        "unique": true,
+                        "count": "3",
+                        "items": [
+                            {
+                            "name": "Oathplate helm",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Oathplate_helm.png?e3d92"
+                            },
+                            {
+                            "name": "Oathplate chest",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Oathplate_chest.png?e3d92"
+                            },
+                            {
+                            "name": "Oathplate legs",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Oathplate_legs.png?045b8"
+                            }
+                        ]
+                        },
+                        {
+                        "name": "Twinflame Staffs",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Twinflame_staff_detail.png/260px-Twinflame_staff_detail.png?e1e78",
+                        "condition": "and",
+                        "unique": true,
+                        "count": "4",
+                        "items": [
+                            {
+                            "name": "Ice element staff crown 1",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Ice_element_staff_crown.png?12e98"
+                            },
+                            {
+                            "name": "Ice element staff crown 2",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Ice_element_staff_crown.png?12e98"
+                            },
+                            {
+                            "name": "Fire element staff crown 1",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Fire_element_staff_crown.png?12e98"
+                            },
+                            {
+                            "name": "Fire element staff crown 2",
+                            "picture_url": "https://oldschool.runescape.wiki/images/Fire_element_staff_crown.png?12e98"
+                            }
+                        ]
+                        }
+                ]
+            }
+			],
+			[
+				{
+                    "id": "E1",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "8",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/Rewards_Chest_%28Fortis_Colosseum%29.png?49d19",
+                    "items": [
+                        {
+                        "name": "Sunfire fanatic helm",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Sunfire_fanatic_helm.png?16f54"
+                        },
+                        {
+                        "name": "Sunfire fanatic cuirass",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Sunfire_fanatic_cuirass.png?16f54"
+                        },
+                        {
+                        "name": "Sunfire fanatic chausses",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Sunfire_fanatic_chausses.png?16a51"
+                        },
+                        {
+                        "name": "Dizana's quiver 1",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver.png?f8a45"
+                        },
+                        {
+                        "name": "Dizana's quiver 2",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver.png?f8a45"
+                        },
+                        {
+                        "name": "Dizana's quiver 3",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver.png?f8a45"
+                        },
+                        {
+                        "name": "Dizana's quiver 4",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver.png?f8a45"
+                        },
+                        {
+                        "name": "Dizana's quiver 5",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver.png?f8a45"
+                        }
+                ]
+            },
+				{
+                    "id": "E2",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "3",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Soulreaper_axe_detail.png/300px-Soulreaper_axe_detail.png?27b3b",
+                    "items": [
+                        {
+                        "name": "Leviathan's lure",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Leviathan%27s_lure.png?7f747"
+                        },
+                        {
+                        "name": "Siren's staff",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Siren%27s_staff.png?7f747"
+                        },
+                        {
+                        "name": "Executioner's axe head",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Executioner%27s_axe_head.png?7f747"
+                        },
+                        {
+                        "name": "Eye of the duke",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Eye_of_the_duke.png?7f747"
+                        }
+                ]
+            },
+				{
+                    "id": "E3",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "8",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Abyssal_Sire_%28phase_1%29.png/440px-Abyssal_Sire_%28phase_1%29.png?0db8f",
+                    "items": [
+                        {
+                        "name": "Unsired or Venator Shard 1",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Unsired_detail.png/400px-Unsired_detail.png?36d00"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 2",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Unsired_detail.png/400px-Unsired_detail.png?36d00"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 3",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Unsired_detail.png/400px-Unsired_detail.png?36d00"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 4",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Unsired_detail.png/400px-Unsired_detail.png?36d00"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 5",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Venator_shard_detail.png/260px-Venator_shard_detail.png?3ad3e"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 6",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Venator_shard_detail.png/260px-Venator_shard_detail.png?3ad3e"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 7",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Venator_shard_detail.png/260px-Venator_shard_detail.png?3ad3e"
+                        },
+                        {
+                        "name": "Unsired or Venator Shard 8",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Venator_shard_detail.png/260px-Venator_shard_detail.png?3ad3e"
+                        }
+                ]
+            },
+				{
+                    "id": "E4",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "3",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Abyssal_Sire_%28phase_1%29.png/440px-Abyssal_Sire_%28phase_1%29.png?0db8f",
+                    "items": [
+                        {
+                        "name": "Virtus mask",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Virtus_mask.png?3a5cd"
+                        },
+                        {
+                        "name": "Virtus robe top",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Virtus_robe_top.png?3a5cd"
+                        },
+                        {
+                        "name": "Virtus robe bottom",
+                        "picture_url": "https://oldschool.runescape.wiki/images/Virtus_robe_bottom.png?9604a"
+                        },
+                        {
+                        "name": "Eye of ayak",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Eye_of_ayak_detail.png/260px-Eye_of_ayak_detail.png?0bf26"
+                        },
+                        {
+                        "name": "Mokhaiotl cloth",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Mokhaiotl_cloth_detail.png/260px-Mokhaiotl_cloth_detail.png?d06ed"
+                        }
+                ]
+            },
+				{
+                    "id": "E5",
+                    "name": "",
+                    "condition": "and",
+                    "unique": true,
+                    "count": "3",
+                    "type": "items",
+                    "skill": null,
+                    "picture_url": "https://oldschool.runescape.wiki/images/thumb/Abyssal_Sire_%28phase_1%29.png/440px-Abyssal_Sire_%28phase_1%29.png?0db8f",
+                    "items": [
+                        {
+                        "name": "Dragon cannon barrel 1",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Dragon_cannon_barrel_detail.png/260px-Dragon_cannon_barrel_detail.png?b117f"
+                        },
+                        {
+                        "name": "Dragon cannon barrel 2",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Dragon_cannon_barrel_detail.png/260px-Dragon_cannon_barrel_detail.png?b117f"
+                        },
+                        {
+                        "name": "Broken dragon hook 1",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Broken_dragon_hook_detail.png/260px-Broken_dragon_hook_detail.png?6966e"
+                        },
+                        {
+                        "name": "Broken dragon hook 2",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Broken_dragon_hook_detail.png/260px-Broken_dragon_hook_detail.png?6966e"
+                        },
+                        {
+                        "name": "Bottled storm",
+                        "picture_url": "https://oldschool.runescape.wiki/images/thumb/Bottled_storm_detail.png/260px-Bottled_storm_detail.png?6fd35"
+                        }
+                ]
+            }
+			]
+		]
+	}
+}
+
